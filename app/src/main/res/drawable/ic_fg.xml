@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- khung phim -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,36h48a4,4 0,0 1,4 4v28a4,4 0,0 1,-4 4h-48a4,4 0,0 1,-4 -4v-28a4,4 0,0 1,4 -4z"/>
+    <!-- mắt anime to -->
+    <path android:fillColor="#2B2D42"
+        android:pathData="M44,54m-7,0a7,8 0,1 1,14 0a7,8 0,1 1,-14 0"/>
+    <path android:fillColor="#2B2D42"
+        android:pathData="M64,54m-7,0a7,8 0,1 1,14 0a7,8 0,1 1,-14 0"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M46,51m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M66,51m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <!-- ngôi sao -->
+    <path android:fillColor="#FFD166"
+        android:pathData="M80,26l2,5l5,2l-5,2l-2,5l-2,-5l-5,-2l5,-2z"/>
+</vector>

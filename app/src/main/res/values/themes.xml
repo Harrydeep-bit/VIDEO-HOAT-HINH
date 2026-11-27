@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VideoHoatHinh" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#E8508A</item>
+        <item name="colorSecondary">#4A6CF7</item>
+    </style>
+</resources>
